@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-28T22:20:56.720034+00:00",
+  "generated_utc": "2026-12-31T19:47:11.554008+00:00",
   "method": "Google News RSS; topic leads only, not keyword volume or difficulty",
   "brands": {
     "totalyields": [
@@ -7,9 +7,15 @@
         "query": "Canada dividend ETF distribution yield total return",
         "results": [
           {
-            "title": "Best Canadian Dividend ETF for Passive Income: My Top Pick - The Motley Fool Canada",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNm9EdW1yUENjblhETGFScTd1bHBpUzZacVFTNlBJVW94RWd1SXl4cTZGcHBDaXhnRkpvNzJZWWFXdU15cTNhNGk1eHRRRS03ZlA3VjdLaXJSR3Q0emI5MmJvUEhVckVHVFNrS05aOW9fR2RjendIaEtjcEc3Z25YcFZMTW9xUnMwd1pqWWUtRVlQN2c?oc=5",
-            "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+            "title": "Best Canadian Dividend ETFs 2027 (And Why I Don't Like Them) - Million Dollar Journey",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FT2JaTEU4RlBoZ1ZnY3RpZkVFNlYzUE1wRkdLNVdmT0I1N19FN01wZTZLaTh5TDJRaEVmUW5wY2tvSmpoY1pydTJCQ0VPQnh2QUlBNzhGMDZ0NzZBUGZud29Jc2JXRElVSDBn?oc=5",
+            "published": "Thu, 01 Jan 1970 00:00:00 GMT",
+            "publisher": "Million Dollar Journey"
+          },
+          {
+            "title": "Why I Love VDY and Its Generous 3% Dividend Yield - The Motley Fool Canada",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONDdUMGdJaVZiLUZ5eWxlZEhtNE9keWN4TlFLdHRCWFFrRERCUFBlSjhHMTdoZUFWTE1kUTVDb3B6OGxlSmpHMjE1c3h3ZnpWNFZKZHFEM2d5dHVKTk00d1lyc3ZELUR1bVBwZDZoNXpyM2x5S3NkbDVoUTB5VU0yZm1oemxBNDg?oc=5",
+            "published": "Wed, 18 Nov 2026 08:00:00 GMT",
             "publisher": "The Motley Fool Canada"
           },
           {
@@ -17,12 +23,6 @@
             "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLW8wcDVhYlRYSmpraGI2aElkVkRVekhadlQxVkZPaDFxMjF5RndEai1vc1VRYmJIUk92ekpkVzZvck1YdUpWb1hrUzVIaGs5RjhkZXZyYTRqQXlwU3RGZy1JT2dPcHdSS3dmcEM4eUlOYXV2R2xmQkhPdGE5QUwtVw?oc=5",
             "published": "Mon, 14 Sep 2026 07:00:00 GMT",
             "publisher": "Yahoo! Finance Canada"
-          },
-          {
-            "title": "Richard Orrell’s Top Picks for Dec. 4, 2026 - BNN Bloomberg",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1R6SkpQQV90X1dHZjA5aTUtMHBfaHZYdjQyTXlWd3Vfb2VaU3R4eWcwcC1kbS1QdER1WW9mNmxWWVYyZGthdHVtdUhMaTZrVTFZOTZnVXNRd3VsYVBuMndjTzE3WlpDTm5odkc2alhOcDlldDdLNjFuUnhzaDZWTEltd0dpM2JSbFA4MVpzaHZoUQ?oc=5",
-            "published": "Fri, 04 Dec 2026 08:00:00 GMT",
-            "publisher": "BNN Bloomberg"
           },
           {
             "title": "Vanguard FTSE Canadian High Dividend Yield Index ETF (TSX:VDY) Shines as Bank Profits Surge and Income Investors Return - kalkine.ca",
@@ -43,10 +43,16 @@
         "query": "TFSA covered call ETF Canada investing",
         "results": [
           {
-            "title": "A TFSA Retirement ETF Yielding Over 10% With Monthly Payments - The Motley Fool Canada",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM2NKTmdaTG80VHZBM0cxOFVVcWVuS1RvUU5YNHhwWWJCTGdPeWZ6SlZKeUs3cjBScnlic0wyS0N5MEQwUkNEWXRzRjM0SXliOFRzNk1QV1plN1BGbzRvSUdIMVg4WlNRWDRYa3VzUnJSQ2lidjhmSjVkNnB4eExzV0wxeDZEZXduY0lJTVViM3hodEV2Uklj?oc=5",
-            "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-            "publisher": "The Motley Fool Canada"
+            "title": "Best Canadian Dividend ETFs 2027 (And Why I Don't Like Them) - Million Dollar Journey",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FT2JaTEU4RlBoZ1ZnY3RpZkVFNlYzUE1wRkdLNVdmT0I1N19FN01wZTZLaTh5TDJRaEVmUW5wY2tvSmpoY1pydTJCQ0VPQnh2QUlBNzhGMDZ0NzZBUGZud29Jc2JXRElVSDBn?oc=5",
+            "published": "Sun, 27 Dec 2026 08:00:00 GMT",
+            "publisher": "Million Dollar Journey"
+          },
+          {
+            "title": "How to Structure a $50,000 TFSA for Practically Constant Income - Yahoo! Finance Canada",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQek1TUDVhd2E1b0Z0Y1pyZms4WW9reUNKVk9HMVQwWk5pcF8yZWUwOGQ4a2lrX09tczBBeFVJeE1vLTZXelJBQ2ZqNEttLUJ1MEppSnVYbDExOFFfZXNGby1BeUdRREYtZHRVcGotd09ZZHp4ajFCLVllb2JKZnExbXN0bklDQTQxRHc?oc=5",
+            "published": "Wed, 20 May 2026 07:00:00 GMT",
+            "publisher": "Yahoo! Finance Canada"
           },
           {
             "title": "Are Covered Call ETFs Good? - Tawcan",
@@ -55,22 +61,16 @@
             "publisher": "Tawcan"
           },
           {
-            "title": "3 Canadian ETFs I’d Snap Up Right Now for My TFSA - Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjRlljcUhtcUF4Ynl3TTdNd2VrQ2hwMDh5Vk5zX0gzSmw0N0tya3FGSUFzdFhiMExSdjYtajZDMldoRVV5XzhiNTNaYUVtSVdFZHNOZEhKTWVwc3RoamxnRFEyTFZKaGdFTEhSZ19Fcnlua1FJXzA4dGxxMA?oc=5",
-            "published": "Sun, 15 Mar 2026 07:00:00 GMT",
-            "publisher": "Yahoo! Finance Canada"
-          },
-          {
-            "title": "A TFSA Retirement ETF With a 10% Yield and Monthly Income Payments - The Motley Fool Canada",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTG1EMWw3SGdRcnU5dndhb0F3NXRuSDl0UjYxUkFzeXBiMHotdzktLXVKOVFMdmpzWjM3aDNZajJpZ2JBRWE3Z2JRZkI1aUdqS0tEdzBYb1V5TnpFeEpqRVFOTWNUWXJlTEJ4Ulpwdmp0Nl9TQVA1dkRkQm5vdnowazM1c1NBdWR5VkpvaWt0a3BXNG1ITzhnaDdPNGgyUQ?oc=5",
-            "published": "Tue, 10 Nov 2026 08:00:00 GMT",
+            "title": "A TFSA Retirement ETF Yielding Over 10% With Monthly Payments - The Motley Fool Canada",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOM2NKTmdaTG80VHZBM0cxOFVVcWVuS1RvUU5YNHhwWWJCTGdPeWZ6SlZKeUs3cjBScnlic0wyS0N5MEQwUkNEWXRzRjM0SXliOFRzNk1QV1plN1BGbzRvSUdIMVg4WlNRWDRYa3VzUnJSQ2lidjhmSjVkNnB4eExzV0wxeDZEZXduY0lJTVViM3hodEV2Uklj?oc=5",
+            "published": "Wed, 02 Dec 2026 08:00:00 GMT",
             "publisher": "The Motley Fool Canada"
           },
           {
-            "title": "Here’s How I’d Put $14,000 to Work for Monthly TFSA Income - Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93UXM3ZERQTTQzY0Q0dHpuMEpUWk9VMEhhdXVWZm1idVJucXpVR09UODRtSlY3S0x4eUJ1UFc0YVRZaHFhd1BVdFRUSXNuN1JmcmxORUlIMi1DMGc1VzN0ajlmQzdBMzhIZld6WnRWV1FiQlgxdTRfRA?oc=5",
-            "published": "Mon, 10 Aug 2026 07:00:00 GMT",
-            "publisher": "Yahoo! Finance Canada"
+            "title": "How to Structure a $50,000 TFSA for Consistent Monthly Income - Moomoo",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM0cydEJGTXVTTnNXRzlBeFk5TUhaMW5KOXVaNTdGeHdwajhCMWQ2WmkxUTh3bTFHVHZjcGFoTnRYNTJqNGdKUjAwS2lPX3NGT3FaTmVjeEdGWjNLZmtkOVRzcEQ3X2RuMEFYSzRyM2NnU0JzZWJkd2dTcWRKbEJ4X2Y3VDFlZThhbDRUTTB3RHZfUDJ4SG9SalFKb1dkd1dfRWVpa2h3?oc=5",
+            "published": "Wed, 11 Nov 2026 08:00:00 GMT",
+            "publisher": "Moomoo"
           }
         ],
         "interpretation": "Research leads requiring independent fact and keyword validation"
@@ -91,6 +91,12 @@
             "publisher": "Fasken"
           },
           {
+            "title": "Mega deduction, missed opportunity — Canada needs comprehensive tax reform, not piecemeal fixes: Kenneth J. McKenzie - The Macdonald-Laurier Institute",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbTkzN0ZyRE1FUml1dHVOWVVrWHFWVEY4TjNhMWZJZVpmaXVjRGE0YUQwaEFla0xiREI2clZ6Uk5VQjlaUEF4QkllbzQtQXdZaUl3Mldtc0llSElWZVhUWW9COXlheTNRd2pSaDU3NTU1cWlQRXhBVFJYUGdkUW1ycGZxVXpqR3I0THZvaUp1THdOanZYakZqQXVZSmxIUThwN3oxdmZVT1VtNjRobzlTYm52aC1IRzV1YWFTTkE3Wm5qa0FVZzdsdXdCeUkyck5qOUFFX1p3?oc=5",
+            "published": "Thu, 29 Oct 2026 07:00:00 GMT",
+            "publisher": "The Macdonald-Laurier Institute"
+          },
+          {
             "title": "\"Big Bang\" Tax Reform: Unleashing Growth in the Canadian Economy - C.D. Howe Institute",
             "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUxQXzE3ZHNOY2tpTVEwS05lZ2tySEkwaXZSRUVGU2Z0N29LVXNoRHZLQWRjOXE4cURMdDh1dnJQLTZXQkpjSEVSeFVDVkRpbEF3S3gtbjFkeExCeUh4cUJqcVBKSUtWQlIxUHhfZllJQ0s2Ukl1b3dGZklqYy1WaEN3bnZUbFRNZUdQaWt1Ri02Q3N4Z09hdw?oc=5",
             "published": "Tue, 03 Mar 2026 08:00:00 GMT",
@@ -101,12 +107,6 @@
             "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY2lyUl9QV3lpa18ybkJaVVIxemI4TzRVWVFyczBaNkNock9rcVczenpac1JVNG16cWJzaXRJTk9tSEFFZkNxeGFUaHdUQVVabEswYlJ1M01HVlRoZEl1YmczbDFSNlZwTy15NE1zZDRlaC1zQUd4dnRGZ1R3c2NiWG9hMEoxelVtaG1wNVVOWHZXWlktaGgzQ3IyLXR5WHQtQnE4OWN2aHhpTm5QMDdqWVJadldhY0hra0E?oc=5",
             "published": "Thu, 05 Nov 2026 08:00:00 GMT",
             "publisher": "RBC Wealth Management"
-          },
-          {
-            "title": "Maxed Out Your TFSA? The Account Where Canadian Dividends Are Taxed Less - Yahoo! Finance Canada",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ0JBOU9vODVKbmhvaDFUQXJSajVKWTBSajBRYXlCY0N4VGM2eFBkYU5zS2oxYTJMa1Jqc2J4Sk9zX19KaDBQUTVKMnlla2ZlbTVyVXdyLU1lVXdOVHNtcHlZUkwxdDFMd2NvcmttUmlKYVczZFM3RXNLT01pMTdKSkMyNzFESldRcUE?oc=5",
-            "published": "Fri, 16 Oct 2026 07:00:00 GMT",
-            "publisher": "Yahoo! Finance Canada"
           }
         ],
         "interpretation": "Research leads requiring independent fact and keyword validation"
@@ -153,16 +153,52 @@
             "publisher": "Lifewire"
           },
           {
-            "title": "How to Convert HEIC Files to JPEG Directly on iPhone (No Apps Needed) - Make Tech Easier",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0STQwem5NU3dIUWJGUzhWU0h2bzZsUy1fbE0zdG9aSlc3T1kzR0p3bER3X2dvOE1tYWM4dXV3UVRGdEgxMXJEUEo3TEViWXBaUTk5U1NycE5WaW50TElPMkROd0hBdUtYLUJxQXln?oc=5",
-            "published": "Tue, 17 Feb 2026 08:00:00 GMT",
-            "publisher": "Make Tech Easier"
-          },
-          {
             "title": "The Quickest Ways to Convert HEIC to JPEG - Lifehacker",
             "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Gc3FJUXFSWW1rNFRNLUF5MTdVamhTaW41bXdlTnZoTW1lMXhHVkYyclY5VnlQYXl0MkxzYm5JVnU4aTljem5MMUpBU3dWVXFMOXFGcnZKakUzV0VPZWVDZUpvVi1Kbk5QLXF2Z2NFX1dBOEhLSXk2Q3VWTzI?oc=5",
             "published": "Fri, 03 Jan 2025 08:00:00 GMT",
             "publisher": "Lifehacker"
+          },
+          {
+            "title": "Sick of HEIC Files on Your iPhone? I Have a Trick to Convert Them to JPG - PCMag",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcGlqMTNIZ201dllqVDE5VUJRc2hIZHVNYzU1TDVtV2lXUzlTSWFBVGZRa2pjdkJVZ3J5RE9Fd09Qa0d4R21fenlsN19xXzN1Q3JNUFZPZTdZc3UyTmhZQUxaRmN5cHJYRmZVRGU5UUtEY2tXdE1oMlBybUlWVG1tLWh3R0ZLaWVzTm9PMnZzOE8wSF9x?oc=5",
+            "published": "Wed, 25 Jun 2025 07:00:00 GMT",
+            "publisher": "PCMag"
+          }
+        ],
+        "interpretation": "Research leads requiring independent fact and keyword validation"
+      },
+      {
+        "query": "invoice payment terms net 30 net 60",
+        "results": [
+          {
+            "title": "Burned by Non-Payment, Cannabis Service Providers Tighten Terms - StratCann",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOejBzNWZXdVp4S0pCSUoxdjhlTWxHeEF0ek1HeHpldmtZaGc0Y1NHM290ZDVZWXB1RS1kOFdXVThxT3RDRzc3RWdSZmo3Mm5BUndEY1ZtNVN1UWYtYTdZV3pWWndHcUh5UkpuVmJmbmVCN0ZsX25LdGtnZVNpOHgyc1hfSFRjbUxTcENRVmFpd0xMVEsz?oc=5",
+            "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+            "publisher": "StratCann"
+          },
+          {
+            "title": "Mapping the Cash Flow Cycle of Your Cannabis Grow - Cannabis Industry Journal",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVGNDMXVpUlNiRmx5VUZTNVZKZ3hfMW5YbzA4UlEwNHZhMkdJaGhCb3o2MUZLazZNNk9nZ3MwYkZyVmNyUDBjMTRDcTdxZnBuQkVBWC1ZMTFVamlhWXhxUFZ5NlhHYUR4ZzdiRjN2dmJ5WW1iQ1RKbjlEeWFobWNFWENWY1dHT003QXZpS3dnVUc3RVY1ZU5tdNIBngFBVV95cUxOVkFFd2w0OU96NWhaSmc2aHpnWVEteXR4NXhrSjNlYXQ2NTlfcFBxaUxqZDd1cVF6QjdoRjBMbC1WVjdLRnpKUVg2TUZ2cG5nbENmanJOVlA1ZUFGdFd3U1h4UEdHU0ZJMWNVRVFDMW10MGg0TFJsckxHUWFjbEp6bUFRWXpxakdaNFZTX3RYdUtVUFFaQU1NOWZmdVhZdw?oc=5",
+            "published": "Tue, 10 Nov 2026 08:00:00 GMT",
+            "publisher": "Cannabis Industry Journal"
+          },
+          {
+            "title": "Net Payment Terms: Benefits of Net 30/60/90 Terms - J.P. Morgan",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ043SU5JRjN2MzJsZGRieFNSd05tMHdKdV9YRHdtWHdYckRNTEVNSDJLNEdwdzQxOUZOek4xVE9FOURJWDVidGJmRUM5TE9BR0pKYlhpMzJnbDBqVkI4WU5aWGVLUEhKTnlfVjJfRy1aVE9aQ24zZ1M2RGpjczcwRTY2Z0RZWmtZRC1IY0R4SXVFNkhwOGtEd1pMRGFrU2dkSXYteUExM1poWldCbnc?oc=5",
+            "published": "Wed, 10 Dec 2025 08:00:00 GMT",
+            "publisher": "J.P. Morgan"
+          },
+          {
+            "title": "What Is a Trade Credit? How B2B Trade Credits Work (2026) - Shopify",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95OE0xa1IyVnpNZHVqR0d3djZYbXVsNDdBam1BUlc0Q0VvdFQzY3ZHTWRQWmh1ZWpoNV85MG9Ick1Lc2kxcWxhWUlJY210ZklUUjY5djl0UQ?oc=5",
+            "published": "Fri, 14 Aug 2026 07:00:00 GMT",
+            "publisher": "Shopify"
+          },
+          {
+            "title": "Best Net 60 Vendors for Small Businesses in 2026 - nav.com",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3YjNvTWhESjhnYUNCTmpLWS1aQzk5MlZrSjVZU0tOeVFEOXdWQ2NpVHBzeTdvT1NiY3NIYjNFazh3UUFzUGV4djBfdVhoNFRUMlBueUwtMDBtYTNzdDFGcA?oc=5",
+            "published": "Thu, 28 May 2026 07:00:00 GMT",
+            "publisher": "nav.com"
           }
         ],
         "interpretation": "Research leads requiring independent fact and keyword validation"
@@ -172,6 +208,12 @@
       {
         "query": "printable birthday invitations free",
         "results": [
+          {
+            "title": "18 Free, Printable Baby Shower Invitations - HGTV",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM2Y3aU44OVQ4Z3AyVWVQdGUtYlpxWnNvUGphazQ2SDZwTXJqM0ZNaC1LaldkUW42V21DSWp3VHpBNHJ6ZU0zUXBaNWdwSVJ0bzU3RXdXT2VvbVBLVGRLWTZnSU1NSlVWSTRrMGw1MkFKdnB5cE9TWUlnSEM2VGNFTm9qTlFXU1ZVY2RTTmxQTG80ZmpVeGgtblNzVkRMWEFEa0NacmVyUzM?oc=5",
+            "published": "Mon, 28 Dec 2026 08:00:00 GMT",
+            "publisher": "HGTV"
+          },
           {
             "title": "Martha’s Timeline for Planning the Perfect Party—With a Printable Checklist - www.marthastewart.com",
             "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fVFJNTVJGdUNickswdnpVRXBXamdzd0dZYm9sN0pKZ252d0FwMVFSdWhINjJia3M1RGdqMGlQbTlNYWhqVS1RaUwydjFqODdXcVAzX05INERSVDJXTGdMZTFsMmV3VEhGMGNjUjlJanNtU3I1dnJSOA?oc=5",
@@ -191,12 +233,6 @@
             "publisher": "Ann Voskamp"
           },
           {
-            "title": "Free Christmas Party Invitations - HGTV",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS1ZHV2tEZzY4LUJvR3BXQ0ctNFhYV3dENGl3RFhkdmJDRnpLWWp1WDEyaEtCTUMta2xkTk9VVGZhSGZQODljUDZneElVX2RndXVjM1RSYmJybzhueTJXNi1lZkx5VHFqQVNEZktPX0YtNE54bGNKcjlDVkc2eGZsQ0ZqdDRQbVo1a3lpOG5n?oc=5",
-            "published": "Thu, 06 Feb 2020 22:04:00 GMT",
-            "publisher": "HGTV"
-          },
-          {
             "title": "A Mom's Guide to the Ultimate Allergy-Friendly Halloween & Harry Potter Party - Allergic Living",
             "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON01kSmRUbmpjS2FhQmRrbV95N0t2VzkxNVBKTHFRQlFta01CNDRSekFwYkRHQm5EU0V1SVhZeHBCUnU5TVlWaXhTLTBSV284U1NheXlDUjdxZVl4ZkZCRnFaMzlicWU5bHFxeGJncnFHa0NTUERVLU9rM0g2UnlkRF8wMzBuRHhxd1RRTWpnQnJxak83S2ZPcC0zcmR4Y1JqRTFSZEZYOU8zcTV6aGtfWjdvY2lIQWJZ?oc=5",
             "published": "Thu, 05 Oct 2017 07:00:00 GMT",
@@ -209,22 +245,16 @@
         "query": "Christmas printable party decorations",
         "results": [
           {
-            "title": "The ultimate Christmas quiz for 2026: Printable questions for endless group fun no matter where you are - Cosmopolitan",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc3o5WlhLc2tjSVlFN0hoZDdHZFhYQVY4UFl3Y3VrcFNTS0VTb1U5bEdjSlhvajF1bXBDZEdXODlURGw5dEdkOElMUGxKWkRPbEg1MWs0dDJ3d0VqbXdHWHJ4ZFBuLXRNYk1MOFRYcXM2blVFbzBaZzI4Smc0RzJYRVZOdFNBNEFsSDhvblZIQ0ktNlhN?oc=5",
-            "published": "Tue, 22 Dec 2026 08:00:00 GMT",
-            "publisher": "Cosmopolitan"
-          },
-          {
-            "title": "From Unique to Useful: The Best 3D Printed Gift Ideas of 2026 - All3DP",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRXpkQXAtR3V5U195WC03TTlKcmNZSkRXeUFGQktJTFNHNjNTSjk1U0czTXYwYUR0NmhMOEZOZ3dPN2xkazZjUDVWZ1NaZkt1c2I0blAyUW0xeGN5SEJFOXlJQnJwQVNZajBNczNmaVo4amxTVEtQMGMzVEI3MjUteFRsVlByWWMzeGc?oc=5",
-            "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-            "publisher": "All3DP"
-          },
-          {
             "title": "43 Christmas Catalogs You Can Get by Mail - LoveToKnow",
             "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15NWtKR092emtNNXVDV2pzRmVfTm5OdktlR0ZVbFlBSWZ1OTJJNW94RThmMzdQeUtIeThxWHBZNEJCcmVWUjY4cXNBcUVCMGphNlVqYTVIeWR6UGRpYWJtLXRPQ2c0S3lQZEQ2OHR6aklUekhqMVE?oc=5",
             "published": "Wed, 11 Nov 2026 08:00:00 GMT",
             "publisher": "LoveToKnow"
+          },
+          {
+            "title": "The ultimate Christmas quiz for 2026: Printable questions for endless group fun no matter where you are - Cosmopolitan",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc3o5WlhLc2tjSVlFN0hoZDdHZFhYQVY4UFl3Y3VrcFNTS0VTb1U5bEdjSlhvajF1bXBDZEdXODlURGw5dEdkOElMUGxKWkRPbEg1MWs0dDJ3d0VqbXdHWHJ4ZFBuLXRNYk1MOFRYcXM2blVFbzBaZzI4Smc0RzJYRVZOdFNBNEFsSDhvblZIQ0ktNlhN?oc=5",
+            "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+            "publisher": "Cosmopolitan"
           },
           {
             "title": "Christmas Activities for Kids & Holiday Fun for Families - Mommy Poppins",
@@ -233,10 +263,16 @@
             "publisher": "Mommy Poppins"
           },
           {
-            "title": "Free Printable Happy New Year’s Eve Banner for 2027 - Prudent Penny Pincher",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ldUNCOEJJMFFha3JLVGtWZVM4VU1jdHk5cVhhSmdPVnY3eUVMbk1hTkdHU0xzczRLMkt6R09KSVdoUmk3VHZib3p5SWJRSkFUVU1IaFdzOFktYlBKOFJ2SmF5WHhCaURGMmdJcDltU0Y?oc=5",
-            "published": "Wed, 18 Nov 2026 08:00:00 GMT",
-            "publisher": "Prudent Penny Pincher"
+            "title": "From Unique to Useful: The Best 3D Printed Gift Ideas of 2026 - All3DP",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRXpkQXAtR3V5U195WC03TTlKcmNZSkRXeUFGQktJTFNHNjNTSjk1U0czTXYwYUR0NmhMOEZOZ3dPN2xkazZjUDVWZ1NaZkt1c2I0blAyUW0xeGN5SEJFOXlJQnJwQVNZajBNczNmaVo4amxTVEtQMGMzVEI3MjUteFRsVlByWWMzeGc?oc=5",
+            "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+            "publisher": "All3DP"
+          },
+          {
+            "title": "Easy Christmas Games That Keep Kids Busy (So You Can Wrap Presents in Peace) - Country Living Magazine",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLWFqMEdSdkZsZFV1Qm80bndMWHBycWg2bjV5aGJ5ZkdZcFE1YU1oOW5JY3lTS2xvY3RZbTNtRXUwTEZadGNMSDRlS29mOG51RjdfdlhNMmJSaDAwOGhtU2JwZTFmSm8zQWRUS3JONUR2S1dQNUgxczVqaUN1bFRjZG5n?oc=5",
+            "published": "Wed, 03 Dec 2025 08:00:00 GMT",
+            "publisher": "Country Living Magazine"
           }
         ],
         "interpretation": "Research leads requiring independent fact and keyword validation"
@@ -244,12 +280,6 @@
       {
         "query": "Halloween pumpkin carving templates",
         "results": [
-          {
-            "title": "Nearly 100 of the coolest free geeky pumpkin carving templates for Halloween - Cool Mom Picks",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYV9JTlc3akF1dHN4RW9Uek9pT1VJazJHVTJKOXBVeWxOTGVVdENwTEFKT3ltak9zeHM2UVJiVHM0VUNuc0s0QU5XSTR0NjhrVmE1Q0xxTTNMRlFXMVBfUFMxVU1GOGpBWkxRQm1oRWZiNno0RXlWSnVfX0x4MVhzSWFUVUdsWDhENXRZTUE4NU8?oc=5",
-            "published": "Thu, 24 Dec 2026 01:22:01 GMT",
-            "publisher": "Cool Mom Picks"
-          },
           {
             "title": "46 Free Pumpkin-Carving Templates to Take Your Jack-o’-Lantern to the Next Level - Reader's Digest",
             "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fdUxrR1ZMQUZpNTlSNU1aaW40UG1VVE5xUVhDSFZvb1dqTHFIdDd2cjl2cWM4NmQ4NDZPZkpaUk9UOEVmWVhTZlRXYnIzRkx3dXNfaEYybG9lQzBacGY0QWNScE5hZw?oc=5",
@@ -267,6 +297,12 @@
             "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aRU1sdU4yRnVYcXgzOW9XMll4aHFSZTZkblBkMlFUNVlwdmZ2MUhSaDhNajRabmRpVUIyWkdPdmNXdlBOeVk1UVJ6SmFxRFhZa2ItNWlQT2FHUQ?oc=5",
             "published": "Thu, 15 Oct 2026 07:00:00 GMT",
             "publisher": "The Everymom"
+          },
+          {
+            "title": "These Pumpkin Carving Ideas Go Way Beyond the Classic Jack-o’-Lantern - Good Housekeeping",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNHN1bjVxNUJWNm9RQ21uaTlMWEJHeExPOFRZQUtkdXlhSzVydjhZRzY1bk1xZFFxRUtHVTVVQ2VhdGRGYXdGb09tN0NFbGJQY3VUcXFVa1dZQzAyeDU5dk9Wa3BqUEcyNjYyX0FYN2NhZ1hUaVVweE1XTV9WSDI2YkJXYTRQWUEwSlBGZjdmVWpIU3dHUW00NTVmdWtUd3J0TWlpYjJobw?oc=5",
+            "published": "Sun, 11 Oct 2026 07:00:00 GMT",
+            "publisher": "Good Housekeeping"
           },
           {
             "title": "60 creative pumpkin carving ideas to try this Halloween - House Beautiful",
@@ -289,10 +325,10 @@
             "publisher": "Business Insider"
           },
           {
-            "title": "Email Marketing Calendar 2027: Dates, Template, Examples - Designmodo",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vbkl2UU11bXZpQW5WMDhtRHphdXZ1OWJxdXBHZUQ2MmxFQksyRHdsMUFfSEYzSHl6RjhheFA5d2V2NGV5WlZfVzNNc2Y2dm9DZjdDdXVyYUItMWE4?oc=5",
-            "published": "Fri, 25 Dec 2026 08:00:00 GMT",
-            "publisher": "Designmodo"
+            "title": "How to Create a Timeline in Google Sheets for Projects & Planning - TechRepublic",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CZEdtS0l4UnFVZGdsMFhlZjFRQzVqREJfd21UZC10SXhoV29NeUlRYXVockpjcXdiUDBDUEZlYU1UbEd3dWJrSVpGRHViYkNqVi0wc3RNdUQwUHJZaTZrbFAzdkhJVUZYb0RLOUVhRnA1a2VCUExXTWN6QjUwRWc?oc=5",
+            "published": "Mon, 28 Dec 2026 08:00:00 GMT",
+            "publisher": "TechRepublic"
           },
           {
             "title": "20+ Free Resources for Small Businesses to Leverage Year-Round - U.S. Chamber of Commerce",
@@ -301,10 +337,10 @@
             "publisher": "U.S. Chamber of Commerce"
           },
           {
-            "title": "7 Best Digital Planners of 2026 for Work & Daily Planning - TechRepublic",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6UXZKQXZmOEs3V0NsNVZFNGpRb01IbzhOUVBjV3V2YkJVQ1h1aWpIVWgzbjRXakQ2M3B2UXAwRjJmeHF1MFNlazdzZVhBdmZCM2FYc1JHU1IySWdvVS04VmlNeVE?oc=5",
-            "published": "Wed, 04 Nov 2026 08:00:00 GMT",
-            "publisher": "TechRepublic"
+            "title": "Email Marketing Calendar 2027: Dates, Template, Examples - Designmodo",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vbkl2UU11bXZpQW5WMDhtRHphdXZ1OWJxdXBHZUQ2MmxFQksyRHdsMUFfSEYzSHl6RjhheFA5d2V2NGV5WlZfVzNNc2Y2dm9DZjdDdXVyYUItMWE4?oc=5",
+            "published": "Fri, 25 Dec 2026 08:00:00 GMT",
+            "publisher": "Designmodo"
           },
           {
             "title": "10 Best Business Plan Software - Forbes",
@@ -342,28 +378,21 @@
             "publisher": "We Are Teachers"
           },
           {
-            "title": "13 Creative Ways to Celebrate the First Day of School - Good Housekeeping",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbFY2SVNZRUkzMFhZMzlRSWtIOGN1ckh0QTcwRnFhczhkREk5LUswZUlPRi1qRWwwTnhfT2RObzFDRzhxSnMtcWVqbTBUd3NvZFlmMWVBcmtvaGh3cHNBMEtwd0NDcXFPcHVBVElnYTlaeEVPSEV5YUZhSjItVWlqLXpGV3lSQ1J3QTVzY0ZXeFJJVElUdUR5S1VkTGxTOHc?oc=5",
-            "published": "Tue, 04 Aug 2026 07:00:00 GMT",
-            "publisher": "Good Housekeeping"
-          },
-          {
             "title": "40 New Year’s Eve Activities for Kids to Ring in 2027 - The Everymom",
             "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PNUp4a1Ffa0JfbGpMQzd6RzItTmo1WEdxS0hncHhoVUktcVpsb01HcFhsclB0dXVSUnRxQmFxOHMxWjhnV0xtTUNQOHhKSXVXVWY5d3lUOXFVTThWTkp5Q254LTVzWVJQeXJud253UEN4ckk?oc=5",
             "published": "Wed, 09 Dec 2026 08:00:00 GMT",
             "publisher": "The Everymom"
+          },
+          {
+            "title": "Related Show: Count on June Bug! - PBS",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iLXItR21fZGdXaDFma2ZmYlpiVjROSmRoeHA1SVd4Y3QtV2lONVloclc3S2pmRk81QXV5MW12UUtIZDdHQUFRZm82TUtHcFVPQUo0d1lEUmNsdURPeElIQw?oc=5",
+            "published": "Sat, 28 Feb 2026 02:17:16 GMT",
+            "publisher": "PBS"
           }
         ],
         "interpretation": "Research leads requiring independent fact and keyword validation"
       }
     ]
   },
-  "errors": [
-    {
-      "brand": "filefliphub",
-      "query": "invoice payment terms net 30 net 60",
-      "error_type": "HTTPError",
-      "message": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "errors": []
 }
